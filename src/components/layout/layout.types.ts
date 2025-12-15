@@ -1,0 +1,1 @@
+// Serve para congelar decisões de layout importantes em tipos explícitos.
