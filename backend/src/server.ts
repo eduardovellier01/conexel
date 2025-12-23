@@ -11,7 +11,7 @@ import chatRoutes from "./modules/chat/chat.route";
  * ========================= */
 
 dotenv.config();
-w
+
 /* =========================
  * APP
  * ========================= */

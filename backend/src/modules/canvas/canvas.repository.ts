@@ -1,0 +1,1 @@
+// Responsavel por salvar no banco, carregar no banco, snapshot
